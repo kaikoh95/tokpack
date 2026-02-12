@@ -1,0 +1,10 @@
+{
+  "name": "tokpack",
+  "version": "0.1.0",
+  "description": "Token-Budget Context Packer — pack directory contents into a token-budgeted output",
+  "bin": {
+    "tokpack": "./bin/tokpack.js"
+  },
+  "type": "module",
+  "license": "MIT"
+}
