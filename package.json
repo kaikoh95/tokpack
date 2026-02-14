@@ -5,6 +5,9 @@
   "bin": {
     "tokpack": "./bin/tokpack.js"
   },
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
   "type": "module",
   "license": "MIT"
 }
